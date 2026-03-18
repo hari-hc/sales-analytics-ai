@@ -62,4 +62,4 @@ streamlit run app.py
 
 ##  Author
 
-Your Name
+Hari Charan
